@@ -31,6 +31,8 @@ node_modules/
 dist/
 build/
 
+*This XML file does not appear to ha.txt
+
 # Compiled HTML/CSS/JS (if generated)
 *.map
 
